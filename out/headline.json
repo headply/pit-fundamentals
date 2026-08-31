@@ -1,0 +1,15 @@
+{
+  "periods": 51355,
+  "companies": 99,
+  "revised": 3958,
+  "revised_pct": 7.7,
+  "material_1pct": 2105,
+  "material_1pct_share": 4.1,
+  "large_10pct": 822,
+  "large_10pct_share": 1.6,
+  "median_abs_pct": 1.24,
+  "p90_abs_pct": 25.06,
+  "median_settle_days": 378,
+  "p90_settle_days": 735,
+  "sign_flips": 55
+}

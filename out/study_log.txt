@@ -1,0 +1,96 @@
+Building panel...
+  [ 20/100] INTU   elapsed=   50s cache={'hits': 1, 'misses': 20}
+  [ 40/100] GM     elapsed=  100s cache={'hits': 1, 'misses': 39}
+  [ 60/100] CVS    elapsed=  154s cache={'hits': 2, 'misses': 58}
+  [ 80/100] MMM    elapsed=  208s cache={'hits': 3, 'misses': 77}
+  [100/100] NEM    elapsed=  256s cache={'hits': 4, 'misses': 96}
+  not in SEC ticker file, dropped: ['EA']
+
+facts: 126,266  companies: 99  fields: 6
+
+=== HEADLINE ===
+  periods                  51355
+  companies                99
+  revised                  3958
+  revised_pct              7.7
+  material_1pct            2105
+  material_1pct_share      4.1
+  large_10pct              822
+  large_10pct_share        1.6
+  median_abs_pct           1.24
+  p90_abs_pct              25.06
+  median_settle_days       378
+  p90_settle_days          735
+  sign_flips               55
+
+=== BY FIELD ===
+                  periods  revised  revised_pct  median_abs_pct
+field                                                          
+operating_income   8422.0   1128.0         13.4            2.60
+revenue           10819.0   1077.0         10.0            1.50
+net_income        11647.0    805.0          6.9            1.11
+assets             6686.0    408.0          6.1            0.14
+cash               6855.0    281.0          4.1            1.69
+equity             6926.0    259.0          3.7            0.45
+
+=== BY PERIOD TYPE ===
+                periods  revised_pct
+period_type                         
+instant         20468.0          4.6
+quarter         16359.0          9.9
+annual           5016.0         13.7
+half             4865.0          7.5
+three_quarters   4647.0          7.3
+
+=== MOST REVISED COMPANIES ===
+        periods  revised  revised_pct
+ticker                               
+GE        477.0    166.0         34.8
+D         589.0    120.0         20.4
+CVS       586.0    114.0         19.5
+C         415.0     80.0         19.3
+T         591.0    111.0         18.8
+BAC       442.0     78.0         17.6
+INTU      574.0    100.0         17.4
+DE        590.0    102.0         17.3
+RTX       555.0     93.0         16.8
+F         497.0     79.0         15.9
+AXP       397.0     62.0         15.6
+LMT       613.0     91.0         14.8
+
+=== LEAST REVISED COMPANIES ===
+        periods  revised  revised_pct
+ticker                               
+SBUX      583.0      7.0          1.2
+COST      579.0      6.0          1.0
+XOM       387.0      3.0          0.8
+AMGN      571.0      2.0          0.4
+LRCX      521.0      2.0          0.4
+CSCO      561.0      2.0          0.4
+UNH       566.0      2.0          0.4
+AVGO      296.0      1.0          0.3
+
+=== LARGEST REVISIONS (base > $100M) ===
+ticker            field    period_type period_end   first_value   final_value  total_pct_change  settle_days
+  TMUS       net_income        quarter 2012-09-30  1.926670e+08 -7.735000e+09      -4114.698937          483
+  TMUS operating_income        quarter 2012-09-30  2.922380e+08 -7.593000e+09      -2698.224735          483
+  TMUS       net_income three_quarters 2012-09-30  3.625070e+08 -7.328000e+09      -2121.478206          373
+  TMUS       net_income         annual 2012-12-31  3.941720e+08 -7.336000e+09      -1961.116467          720
+  TMUS       net_income         annual 2011-12-31  3.013100e+08 -4.718000e+09      -1665.829212          727
+  TMUS operating_income three_quarters 2012-09-30  7.024540e+08 -6.644000e+09      -1045.827058          373
+   CVS operating_income           half 2018-06-30  3.590000e+08  4.021000e+09       1020.055710          365
+  TMUS operating_income         annual 2012-12-31  8.239690e+08 -6.397000e+09       -876.364159          720
+  TMUS           equity        instant 2010-12-31  2.541576e+09  2.049200e+10        706.271384         1092
+  TMUS operating_income         annual 2011-12-31  7.475380e+08 -4.279000e+09       -672.412372          727
+   MRK       net_income        quarter 2009-09-30  5.150000e+08  3.424300e+09        564.912621          375
+    VZ       net_income        quarter 2010-06-30 -1.980000e+08 -1.192000e+09       -502.020202          575
+    VZ       net_income           half 2010-06-30  2.110000e+08 -7.490000e+08       -454.976303          364
+  TMUS           equity        instant 2011-12-31  2.927600e+09  1.578500e+10        439.178850         1086
+   MRK             cash        instant 2009-09-30  4.312000e+09  2.181690e+10        405.957792          375
+    BA           equity        instant 2017-12-31  3.550000e+08  1.656000e+09        366.478873          361
+   MRK             cash        instant 2009-06-30  2.989000e+09  1.245760e+10        316.781532          378
+     T operating_income        quarter 2017-12-31  3.590000e+08  1.281000e+09        256.824513          365
+  TMUS operating_income        quarter 2013-03-31  1.078280e+08  3.790000e+08        251.485699          665
+  TMUS           assets        instant 2012-12-31  1.018942e+10  3.362200e+10        229.969876          361
+
+wrote 9 files to C:\Users\onefo\upwork_research\pit-fundamentals\out
