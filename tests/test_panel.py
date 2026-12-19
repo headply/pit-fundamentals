@@ -130,3 +130,11 @@ def test_instant_facts_have_no_start():
     ev = revision_events(df)
     assert len(ev) == 1
     assert ev.iloc[0]["value"] == 5100
+
+
+def test_revision_events_carry_both_accession_numbers(facts):
+    """Each revision names the filing that stated the old value and the one that
+    stated the new value, so the change can be traced to two dated documents."""
+    ev = revision_events(facts)
+    assert ev.iloc[0]["prev_accn"] == "a-2", "the last filing that still stated 100"
+    assert ev.iloc[0]["accn"] == "a-3", "the filing that stated 130"

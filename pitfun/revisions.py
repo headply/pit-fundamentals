@@ -22,6 +22,7 @@ def revision_events(df: pd.DataFrame) -> pd.DataFrame:
     g = d.groupby(PERIOD_KEY, dropna=False)
     d["prev_value"] = g["value"].shift(1)
     d["prev_filed"] = g["filed"].shift(1)
+    d["prev_accn"] = g["accn"].shift(1)
 
     ev = d[d["prev_value"].notna() & (d["value"] != d["prev_value"])].copy()
     if ev.empty:
@@ -35,7 +36,8 @@ def revision_events(df: pd.DataFrame) -> pd.DataFrame:
 
     cols = PERIOD_KEY + [
         "period_type", "prev_value", "value", "abs_change", "pct_change",
-        "prev_filed", "filed", "lag_days", "sign_flip", "form",
+        "prev_filed", "filed", "prev_accn", "accn",
+        "lag_days", "sign_flip", "form",
     ]
     return ev[cols].reset_index(drop=True)
 
